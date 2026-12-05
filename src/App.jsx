@@ -2,14 +2,12 @@ import { useState } from 'react'
 
 
 import React from 'react'
-import Comp1 from './Components/Comp1'
-import Comp2 from './Components/Comp2'
+import Comp1 from './compnonts/Comp1'
 
 export const App = () => {
   return (
     <>
     <Comp1/>
-    <Comp2/>
     </>
   )
 }
