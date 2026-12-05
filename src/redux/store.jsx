@@ -3,6 +3,7 @@ import { counterSlice } from './counterSlice'
 
 export const store = configureStore({
   reducer: {
-    count : counterSlice
+    count : counterSlice.reducer
   }
 })
+
