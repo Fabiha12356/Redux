@@ -21,13 +21,16 @@ reducers:{
 
     reset : (state)=>{
         state.value = 0
+    },
+    user : ()=>{
+        state.value = "fabiha"
     }
 }
 
 
   });
 
-  export const {incremeant,decrement,reset} = counterSlice.actions;
+  export const {incremeant,decrement,reset,user} = counterSlice.actions;
 
 
   export default counterSlice.reducer
